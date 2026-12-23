@@ -59,13 +59,16 @@
 
 //Input the radius of a circle (1–100 only) and calculate its area. Handle invalid
 //inputs.
-#include <stdio.h>
-int main () {
-    int r; 
-    float pi = 3.141592;
-    printf("Enter Radius --> ");
-    scanf("%d", &r);
-    float area = pi*r*r;
-    printf("Area of the Circle is --> %.2f sq cm\n", area);
-    return 0;
-}
+// #include <stdio.h>
+// int main () {
+//     int r; 
+//     float pi = 3.141592;
+//     printf("Enter Radius --> ");
+//     scanf("%d", &r);
+//     float area = pi*r*r;
+//     printf("Area of the Circle is --> %.2f sq cm\n", area);
+//     return 0;
+// }
+
+//Input temperature in Celsius and display the equivalent Fahrenheit and Kelvin
+// values.
