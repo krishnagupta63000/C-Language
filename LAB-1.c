@@ -31,16 +31,28 @@
 
 // Input two positive integers x and y. Check whether y is divisible by x. For negative
 // inputs, display 'Invalid Input'.
+// #include <stdio.h>
+// int main () {
+//     int x, y;
+//     printf("Enter X: ");
+//     scanf("%d", &x);
+//     printf("Enter Y: ");
+//     scanf("%d", &y);
+//     if((y % x == 0) && (x>0)) {
+//            printf("Divisible by x");
+//     }
+//     else printf("Invalid Input");
+//     return 0;
+// }
+
+//Input an integer and determine whether it is even or odd
+
 #include <stdio.h>
 int main () {
-    int x, y;
-    printf("Enter X: ");
-    scanf("%d", &x);
-    printf("Enter Y: ");
-    scanf("%d", &y);
-    if((y % x == 0) && (x>0)) {
-           printf("Divisible by x");
-    }
-    else printf("Invalid Input");
+    int n;
+    printf("Enter a number --> ");
+    scanf("%d", &n);
+    if (n%2==0) printf("Even Number");
+    else printf("Odd Number");
     return 0;
 }
