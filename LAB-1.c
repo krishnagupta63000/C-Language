@@ -47,12 +47,25 @@
 
 //Input an integer and determine whether it is even or odd
 
+// #include <stdio.h>
+// int main () {
+//     int n;
+//     printf("Enter a number --> ");
+//     scanf("%d", &n);
+//     if (n%2==0) printf("Even Number");
+//     else printf("Odd Number");
+//     return 0;
+// }
+
+//Input the radius of a circle (1–100 only) and calculate its area. Handle invalid
+//inputs.
 #include <stdio.h>
 int main () {
-    int n;
-    printf("Enter a number --> ");
-    scanf("%d", &n);
-    if (n%2==0) printf("Even Number");
-    else printf("Odd Number");
+    int r; 
+    float pi = 3.141592;
+    printf("Enter Radius --> ");
+    scanf("%d", &r);
+    float area = pi*r*r;
+    printf("Area of the Circle is --> %.2f sq cm\n", area);
     return 0;
 }
