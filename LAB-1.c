@@ -17,14 +17,30 @@
 // }
 
 //Input the length and width (in metres) of a rectangular plot and calculate its area
+// #include <stdio.h>
+// int main () {
+//     int l, b;
+//     printf("Enter Length--> ");
+//     scanf("%d", &l);
+//     printf("Enter breadth--> ");
+//     scanf("%d",&b);
+//     int area = l*b;
+//     printf("Area of Given Rectangle is --> %d sq cm\n", area);
+//     return 0;
+// }
+
+// Input two positive integers x and y. Check whether y is divisible by x. For negative
+// inputs, display 'Invalid Input'.
 #include <stdio.h>
 int main () {
-    int l, b;
-    printf("Enter Length--> ");
-    scanf("%d", &l);
-    printf("Enter breadth--> ");
-    scanf("%d",&b);
-    int area = l*b;
-    printf("Area of Given Rectangle is --> %d sq cm\n", area);
+    int x, y;
+    printf("Enter X: ");
+    scanf("%d", &x);
+    printf("Enter Y: ");
+    scanf("%d", &y);
+    if((y % x == 0) && (x>0)) {
+           printf("Divisible by x");
+    }
+    else printf("Invalid Input");
     return 0;
-} 
+}
