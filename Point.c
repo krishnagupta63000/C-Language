@@ -8,9 +8,9 @@ int main () {
     scanf("%d", &x);
     printf("Enter Y --> ");
     scanf("%d", &y);
-    if(x==0) printf("Y-axis");
+    if (x==0 && y==0) printf("Origin");
+    else if(x==0) printf("Y-axis");
     else if (y==0) printf("X-axis");
-    else if (x==0 && y==0) printf("Origin");
     else printf("Invalid Input");
     return 0;
 }
