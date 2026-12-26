@@ -38,15 +38,29 @@
 // }
 
 
+// #include <stdio.h>
+// int main () {
+//     int n;
+//     printf("Enter n --> ");
+//     scanf("%d", &n);
+//     int a = 3;
+//     for(int i = 1; i <= n; i++) {
+//         printf("%d ", a);
+//         a = a*4;
+//     }
+//     return 0;
+// }
+
 #include <stdio.h>
 int main () {
     int n;
     printf("Enter n --> ");
     scanf("%d", &n);
-    int a = 3;
-    for(int i = 1; i <= n; i++) {
+    int a = 100;
+    for(int i = 1; i < n; i++) {
         printf("%d ", a);
-        a = a*4;
+        a = a-3;
+        if (a<0){ break; }
     }
     return 0;
 }
