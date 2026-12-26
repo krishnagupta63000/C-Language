@@ -51,16 +51,31 @@
 //     return 0;
 // }
 
+// #include <stdio.h>
+// int main () {
+//     int n;
+//     printf("Enter n --> ");
+//     scanf("%d", &n);
+//     float a = 100;
+//     for(int i = 1; i < n; i++) {
+//         printf("%f ", a);
+//         a = a/2;
+//         // if (a<0){ break; }
+//     }
+//     return 0;
+// }
+
+
 #include <stdio.h>
 int main () {
-    int n;
-    printf("Enter n --> ");
-    scanf("%d", &n);
-    float a = 100;
-    for(int i = 1; i < n; i++) {
-        printf("%f ", a);
-        a = a/2;
-        // if (a<0){ break; }
+    long long n;
+    printf("Enter a number: ");
+    scanf("%lld", &n);
+    int count = 0;
+    while(n>0) {
+        n = n/10;
+        count += 1;
     }
+    printf("Number of digits = %d\n", count);
     return 0;
 }
