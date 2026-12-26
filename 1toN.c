@@ -56,11 +56,11 @@ int main () {
     int n;
     printf("Enter n --> ");
     scanf("%d", &n);
-    int a = 100;
+    float a = 100;
     for(int i = 1; i < n; i++) {
-        printf("%d ", a);
-        a = a-3;
-        if (a<0){ break; }
+        printf("%f ", a);
+        a = a/2;
+        // if (a<0){ break; }
     }
     return 0;
 }
