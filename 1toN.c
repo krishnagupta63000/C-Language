@@ -132,19 +132,33 @@
 // }
 
 
+// #include <stdio.h>
+// int main () {
+//     int n, ld;
+//     printf("Enter a number --> ");
+//     scanf("%d", &n);
+//     int rev = 0;
+//     int sum = n;
+//     while(n>0) {
+//         ld = n % 10;
+//         rev = rev*10 + ld;
+//         n = n / 10;
+//     }
+//     sum = sum + rev;
+//     printf("Sum is %d \n", sum);
+//     return 0;
+// }
+
+
 #include <stdio.h>
 int main () {
-    int n, ld;
-    printf("Enter a number --> ");
+    int fact = 1 , n;
+    printf("Enter number --> ");
     scanf("%d", &n);
-    int rev = 0;
-    int sum = n;
-    while(n>0) {
-        ld = n % 10;
-        rev = rev*10 + ld;
+    for(int i = 1; i <= n; i++) {
+        fact = fact * n;
         n = n / 10;
     }
-    sum = sum + rev;
-    printf("Sum is %d \n", sum);
+    printf("Factorial is --> %d", fact);
     return 0;
 }
