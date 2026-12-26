@@ -19,10 +19,20 @@
 //     return 0;
 // }
 
+// #include <stdio.h>
+// int main () {
+//     for (int i=1; i<=100; i++) {
+//         if (i%2==0) printf("%d ", i);
+//     }
+//     return 0;
+// }
+
 #include <stdio.h>
 int main () {
-    for (int i=1; i<=100; i++) {
-        if (i%2==0) printf("%d ", i);
+    int n = 19;
+    for (int i = 1; i <= 10; i++) {
+        if (i==10) printf("%d X %d = %d\n" n, i, n*i);
+        printf("%d X %d  = %d\n", n, i, n*i);
     }
     return 0;
 }
