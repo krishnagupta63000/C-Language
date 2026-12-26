@@ -81,17 +81,35 @@
 // }
 
 
+// #include <stdio.h>
+// int main () {
+//     int n;
+//     printf("Enter N : ");
+//     scanf("%d", &n);
+//     int sum = 0;
+//     while (n>0){
+//         int digit = n % 10;
+//         sum = sum + digit;
+//         n = n / 10;
+//     }
+//     printf("Sum of Digits is --> %d\n", sum);
+//     return 0;
+// }
+
+
 #include <stdio.h>
 int main () {
-    int n;
-    printf("Enter N : ");
+    int n, pos = 1, ld, sum = 0;
+    printf("Enter N --> ");
     scanf("%d", &n);
-    int sum = 0;
-    while (n>0){
-        int digit = n % 10;
-        sum = sum + digit;
+    while(n>0){
+        ld = n % 10;
+        if (pos % 2 == 0){
+           sum += ld;
+        }
         n = n / 10;
+        pos+=1;
     }
-    printf("Sum of Digits is --> %d\n", sum);
+    printf("Sum of Digits at even positions --> %d\n", sum);
     return 0;
 }
