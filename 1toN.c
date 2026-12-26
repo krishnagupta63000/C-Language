@@ -115,18 +115,36 @@
 // }
 
 
+// #include <stdio.h>
+// int main () {
+//     int n;
+//     printf("Enter a Number --> ");
+//     scanf("%d", &n);
+//     int temp = 0;
+//     int ld;
+//     while(n>0) {
+//         ld = n % 10;
+//         temp = temp*10 + ld;
+//         n = n / 10;
+//     }
+//     printf("Reverse Number --> %d\n", temp);
+//     return 0;
+// }
+
+
 #include <stdio.h>
 int main () {
-    int n;
-    printf("Enter a Number --> ");
+    int n, ld;
+    printf("Enter a number --> ");
     scanf("%d", &n);
-    int temp = 0;
-    int ld;
+    int sum = 0;
+    int rev = 0;
     while(n>0) {
         ld = n % 10;
-        temp = temp*10 + ld;
+        rev = rev*10 + ld;
+        sum += ld;
         n = n / 10;
     }
-    printf("Reverse Number --> %d\n", temp);
+    printf("Sum is %d and reverse is %d\n", sum, rev);
     return 0;
 }
