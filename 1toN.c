@@ -137,14 +137,14 @@ int main () {
     int n, ld;
     printf("Enter a number --> ");
     scanf("%d", &n);
-    int sum = 0;
     int rev = 0;
+    int sum = n;
     while(n>0) {
         ld = n % 10;
         rev = rev*10 + ld;
-        sum += ld;
         n = n / 10;
     }
-    printf("Sum is %d and reverse is %d\n", sum, rev);
+    sum = sum + rev;
+    printf("Sum is %d \n", sum);
     return 0;
 }
