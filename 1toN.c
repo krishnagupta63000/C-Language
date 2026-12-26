@@ -150,15 +150,31 @@
 // }
 
 
+// #include <stdio.h>
+// int main () {
+//     int fact = 1 , n;
+//     printf("Enter number --> ");
+//     scanf("%d", &n);
+//     for(int i = 1; i <= n; i++) {
+//         fact = fact * n;
+//         n = n / 10;
+//     }
+//     printf("Factorial is --> %d", fact);
+//     return 0;
+// }
+
+// Two numbers are entered through the keyboard. Write a program to find the value of one number raised to the power of another.
 #include <stdio.h>
 int main () {
-    int fact = 1 , n;
-    printf("Enter number --> ");
-    scanf("%d", &n);
-    for(int i = 1; i <= n; i++) {
-        fact = fact * n;
-        n = n / 10;
+    int a, b;
+    printf("Enter Number: ");
+    scanf("%d", &a);
+    printf("Enter Power: ");
+    scanf("%d", &b);
+    int ans = 1;
+    for(int i = 1; i <= b; i++) {
+        ans = ans * a;
     }
-    printf("Factorial is --> %d", fact);
+    printf("Answer --> %d\n", ans);
     return 0;
 }
