@@ -27,12 +27,26 @@
 //     return 0;
 // }
 
+// #include <stdio.h>
+// int main () {
+//     int n = 19;
+//     for (int i = 1; i <= 10; i++) {
+//         if (i==10) printf("%d X %d = %d\n" n, i, n*i);
+//         printf("%d X %d  = %d\n", n, i, n*i);
+//     }
+//     return 0;
+// }
+
+
 #include <stdio.h>
 int main () {
-    int n = 19;
-    for (int i = 1; i <= 10; i++) {
-        if (i==10) printf("%d X %d = %d\n" n, i, n*i);
-        printf("%d X %d  = %d\n", n, i, n*i);
+    int n;
+    printf("Enter n --> ");
+    scanf("%d", &n);
+    int a = 3;
+    for(int i = 1; i <= n; i++) {
+        printf("%d ", a);
+        a = a*4;
     }
     return 0;
 }
