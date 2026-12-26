@@ -97,19 +97,36 @@
 // }
 
 
+// #include <stdio.h>
+// int main () {
+//     int n, pos = 1, ld, sum = 0;
+//     printf("Enter N --> ");
+//     scanf("%d", &n);
+//     while(n>0){
+//         ld = n % 10;
+//         if (pos % 2 == 0){
+//            sum += ld;
+//         }
+//         n = n / 10;
+//         pos+=1;
+//     }
+//     printf("Sum of Digits at even positions --> %d\n", sum);
+//     return 0;
+// }
+
+
 #include <stdio.h>
 int main () {
-    int n, pos = 1, ld, sum = 0;
-    printf("Enter N --> ");
+    int n;
+    printf("Enter a Number --> ");
     scanf("%d", &n);
-    while(n>0){
+    int temp = 0;
+    int ld;
+    while(n>0) {
         ld = n % 10;
-        if (pos % 2 == 0){
-           sum += ld;
-        }
+        temp = temp*10 + ld;
         n = n / 10;
-        pos+=1;
     }
-    printf("Sum of Digits at even positions --> %d\n", sum);
+    printf("Reverse Number --> %d\n", temp);
     return 0;
 }
