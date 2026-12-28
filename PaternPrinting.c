@@ -113,26 +113,41 @@
 //     return 0;
 // }
 
+// #include <stdio.h>
+// int main () {
+//     for (int i = 0; i < 5; i++){
+//         int n = 1;
+//         int s = 65;
+//         if (i%2==0){
+//             for (int j = 0; j < i+1; j++){
+//                 printf("%d ", n);
+//                 n += 1;
+//             }
+//             printf("\n");
+//         }
+//         else {
+//             for (int j = 0; j < i+1; j++){
+//                 char ch = (char)s;
+//                 printf("%c ", ch);
+//                 s += 1;
+//             }
+//             printf("\n");
+//         }
+//     }
+//     return 0;
+// }
+
 #include <stdio.h>
 int main () {
-    for (int i = 0; i < 5; i++){
-        int n = 1;
-        int s = 65;
-        if (i%2==0){
-            for (int j = 0; j < i+1; j++){
-                printf("%d ", n);
-                n += 1;
-            }
-            printf("\n");
+    int n;
+    printf("Enter N: ");
+    scanf ("%d", &n);
+    for(int i = 0; i < n; i++) {
+        for(int j = 0; j < n; j++) {
+            if (i == n/2 || j == n/2) printf("* ");
+            else printf("  ");
         }
-        else {
-            for (int j = 0; j < i+1; j++){
-                char ch = (char)s;
-                printf("%c ", ch);
-                s += 1;
-            }
-            printf("\n");
-        }
+        printf("\n");
     }
     return 0;
 }
