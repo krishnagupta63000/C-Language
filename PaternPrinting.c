@@ -99,16 +99,40 @@
 // }
 
 
+// #include <stdio.h>
+// int main () {
+//     for (int i = 1; i <= 4; i++){
+//         int n = 65;
+//         for (int j = 1; j <= i; j++){
+//             char ch = (char)n;
+//             printf("%c ", ch);
+//             n += 1;
+//         }
+//         printf("\n");
+//     }
+//     return 0;
+// }
+
 #include <stdio.h>
 int main () {
-    for (int i = 1; i <= 4; i++){
-        int n = 65;
-        for (int j = 1; j <= i; j++){
-            char ch = (char)n;
-            printf("%c ", ch);
-            n += 1;
+    for (int i = 0; i < 5; i++){
+        int n = 1;
+        int s = 65;
+        if (i%2==0){
+            for (int j = 0; j < i+1; j++){
+                printf("%d ", n);
+                n += 1;
+            }
+            printf("\n");
         }
-        printf("\n");
+        else {
+            for (int j = 0; j < i+1; j++){
+                char ch = (char)s;
+                printf("%c ", ch);
+                s += 1;
+            }
+            printf("\n");
+        }
     }
     return 0;
 }
