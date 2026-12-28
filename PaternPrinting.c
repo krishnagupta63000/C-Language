@@ -58,11 +58,25 @@
 // }
 
 
-#include<stdio.h>
+// #include<stdio.h>
+// int main () {
+//     for (int i = 1; i <= 4; i++){
+//         for(int j = 1; j <= 5-i; j++){
+//             printf("%d ", j);
+//         }
+//         printf("\n");
+//     }
+//     return 0;
+// }
+
+
+#include <stdio.h>
 int main () {
     for (int i = 1; i <= 4; i++){
-        for(int j = 1; j <= 5-i; j++){
-            printf("%d ", j);
+        int n = 1;
+        for(int j = 1; j <= i; j++){
+            printf("%d ", n);
+            n += 2;
         }
         printf("\n");
     }
